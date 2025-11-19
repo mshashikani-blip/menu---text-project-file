@@ -1,0 +1,24 @@
+h1 {
+background-color:#31694E; 
+color:white; 
+text-align:center; 
+/*border-radius:10px;*/
+
+/*border-top-left-radius:20px;
+border-top-right-radius:0px;
+border-bottom-right-radius:20px;
+border-bottom-left-radius:0px;*/
+
+/*border-radius:20px 0 20px 0px;*/
+
+border-radius: 10% 30% 50% 70%;
+
+}
+
+
+p {/*border-width:2px; border-style:solid; border-color:#31694E; padding: 10px;*/
+boder: 2px solid #32694E;/*padding:20px;*/
+/*padding-left: 10px; 
+padding-right: 10px; 
+padding-top: 20px; 
+padding-bottom:}
